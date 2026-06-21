@@ -6,11 +6,12 @@ A responsive, multi-page travel agency website built with HTML, CSS, and Bootstr
 
 ## Features
 - ✅ Fully responsive layout (Bootstrap 5 grid + navbar)
-- ✅ Clean, modern UI with a soft hero section
+- ✅ Modern hero section with gradient + background image overlay
+- ✅ Hover-animated destination cards
 - ✅ Popular travel packages showcase on the homepage
-- ✅ Destinations gallery page with image cards
+- ✅ Destinations gallery page with 6 image cards
 - ✅ About page covering mission, vision & team
-- ✅ Custom theme via CSS variables
+- ✅ Custom teal/orange theme via CSS variables
 - ✅ Google Fonts (Inter)
 
 ## Pages
@@ -28,13 +29,9 @@ A responsive, multi-page travel agency website built with HTML, CSS, and Bootstr
 ├── index.html
 ├── destinations.html
 ├── about.html
-├── style.css
-└── images/
-    ├── beach.jfif
-    ├── moutain.jfif
-    ├── dubai.jfif
-    └── swizerland.jfif
+└── style.css
 ```
+> Images are served from Lorem Picsum (high-quality placeholder photography) rather than bundled locally.
 
 ## Run It Locally
 ```bash
